@@ -1,7 +1,5 @@
 # HomewiseVision
 
-```[![Live Demo](https://img.shields.io/badge/Live_Demo-View_Application-blue)](https://homewise-vision-prod.vercel.app/)```
-
 **HomewiseVision** is an augmented reality application designed to help users visualize, configure, and evaluate residential building concepts before construction begins.
 
 The application uses marker-based augmented reality to place interactive 3D house models in the physical environment. Users can navigate around the models, customize architectural elements, arrange furniture, estimate construction costs, and retain account activity and history through Firebase.
