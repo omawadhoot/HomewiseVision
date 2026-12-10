@@ -4,7 +4,7 @@
 
 The app uses marker-based AR scanning to place interactive 3D house models in the real world. Users can move through an environment, customize house elements, place furniture, save their history, and calculate an initial construction estimate.
 
-**Live demo:** https://homewise-vision-prod.vercel.app/
+**More Information:** https://homewise-vision-prod.vercel.app/
 
 ## Features
 
