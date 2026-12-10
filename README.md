@@ -1,6 +1,6 @@
 # HomewiseVision
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-View_Application-blue)](https://homewise-vision-prod.vercel.app/)
+```[![Live Demo](https://img.shields.io/badge/Live_Demo-View_Application-blue)](https://homewise-vision-prod.vercel.app/)```
 
 **HomewiseVision** is an augmented reality application designed to help users visualize, configure, and evaluate residential building concepts before construction begins.
 
