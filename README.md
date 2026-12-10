@@ -26,8 +26,8 @@ HomewiseVision provides an accessible digital environment for early-stage home p
 
 - **Engine:** Unity 2022.3.55f1
 - **Programming Language:** C#
-- **AR Framework:** Unity XR Foundation
-- **Marker Tracking:** Vuforia/QCAR
+- **AR Framework:** Unity AR Foundation
+- **Marker Tracking:** Vuforia Engine
 - **Authentication:** Firebase Authentication
 - **Database:** Cloud Firestore
 - **User Interface:** Unity UI with TextMesh Pro
