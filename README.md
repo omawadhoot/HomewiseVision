@@ -1,51 +1,58 @@
 # HomewiseVision
 
-**HomewiseVision** is an augmented reality application for exploring, customizing, and estimating the cost of residential designs before construction begins.
+[![Live Demo](https://img.shields.io/badge/Live_Demo-View_Application-blue)](https://homewise-vision-prod.vercel.app/)
 
-The app uses marker-based AR scanning to place interactive 3D house models in the real world. Users can move through an environment, customize house elements, place furniture, save their history, and calculate an initial construction estimate.
+**HomewiseVision** is an augmented reality application designed to help users visualize, configure, and evaluate residential building concepts before construction begins.
 
-**More Information:** https://homewise-vision-prod.vercel.app/
+The application uses marker-based augmented reality to place interactive 3D house models in the physical environment. Users can navigate around the models, customize architectural elements, arrange furniture, estimate construction costs, and retain account activity and history through Firebase.
 
-## Features
+## Overview
 
-- Marker-based augmented reality house visualization
-- Free-roam movement around 3D models
-- Furniture placement and dragging
-- House and model customization
+HomewiseVision provides an accessible digital environment for early-stage home planning. By combining 3D visualization, marker-based scanning, and real-time cost estimation, the application enables users to explore design decisions and assess spatial arrangements before committing to physical construction.
+
+**More information:** https://homewise-vision-prod.vercel.app/
+
+## Key Features
+
+- Marker-based augmented reality visualization for 3D house models
+- Interactive movement and inspection from multiple viewpoints
+- Drag-and-drop furniture placement
+- Customization of house models and architectural elements
 - Real-time construction cost estimation
 - Firebase email/password authentication
-- User profiles and activity/history through Firebase Firestore
-- Password reset support
-- Landing, cost, blueprint, about, and history screens
+- User profiles and activity history stored in Cloud Firestore
+- Password recovery support
+- Dedicated landing, cost estimation, blueprint, about, and history screens
 
-## Technology
+## Technology Stack
 
-- Unity 2022.3.55f1
-- C#
-- Unity AR/XR Foundation
-- Vuforia/QCAR marker assets
-- Firebase Authentication
-- Firebase Firestore
-- TextMesh Pro
+- **Engine:** Unity 2022.3.55f1
+- **Programming Language:** C#
+- **AR Framework:** Unity XR Foundation
+- **Marker Tracking:** Vuforia/QCAR
+- **Authentication:** Firebase Authentication
+- **Database:** Cloud Firestore
+- **User Interface:** Unity UI with TextMesh Pro
+- **3D Assets:** Prefabs, house models, materials, and shaders
 
 ## Project Structure
 
 ```text
 Assets/
 ├── AR-Targets/                  Marker and target assets
-├── Cost-Estimation-Models/      Building prefabs for estimation views
+├── Cost-Estimation-Models/      Building prefabs used for estimation views
 ├── House-Models/                3D house and building models
 ├── Models/                      Additional 3D models
 ├── Prefabs/                     Reusable Unity prefabs
 ├── Scenes/                      Application scenes
-├── Scripts/                    C# gameplay and application logic
-├── StreamingAssets/             Runtime asset bundles and AR data
+├── Scripts/                     C# gameplay and application logic
+├── StreamingAssets/             Runtime assets and AR data
 ├── Images/                      Image assets
 ├── Sprites/                     UI sprites
 └── Materials/                   Materials and shaders
 
-ProjectSettings/                 Unity project configuration
-QCAR/                            Vuforia/QCAR data
+ProjectSettings/                  Unity project configuration
+QCAR/                             Vuforia/QCAR data
 ```
 
 ## Getting Started
@@ -54,8 +61,8 @@ QCAR/                            Vuforia/QCAR data
 
 - Unity Hub
 - Unity Editor **2022.3.55f1**
-- Android or iOS device that supports AR and the required AR frameworks
-- A Firebase project (for authentication and saved user data)
+- An Android or iOS device that supports AR and the required platform frameworks
+- A Firebase project for authentication and persistent user data
 
 ### Open the Project
 
@@ -66,45 +73,45 @@ QCAR/                            Vuforia/QCAR data
    cd HomewiseVision
    ```
 
-2. Open **Unity Hub**.
+2. Open Unity Hub.
 3. Select **Add project from disk** and choose the cloned repository folder.
-4. Open the project using Unity **2022.3.55f1**.
-5. Wait for Unity to import packages and assets.
+4. Open the project with Unity **2022.3.55f1**.
+5. Allow Unity to import all required packages and assets.
 
-### Firebase Setup
+### Firebase Configuration
 
-Firebase Authentication and Firestore are used by the app. If you are creating your own Firebase backend:
+Firebase Authentication and Cloud Firestore provide account and data services for the application. To configure a new backend:
 
 1. Create a project in the [Firebase Console](https://console.firebase.google.com/).
-2. Register an Android or iOS app for that project.
+2. Register an Android or iOS application in the Firebase project.
 3. Enable **Email/Password** authentication.
 4. Enable **Cloud Firestore**.
-5. Download and place your Firebase configuration files in the project as required by Firebase Unity SDK setup.
-6. Ensure your app's package name and Firebase project configuration match.
+5. Download the appropriate Firebase configuration files and place them in the project according to the Firebase Unity SDK setup.
+6. Verify that the application package name matches the registered Firebase application.
 
-> Never commit private keys or service credentials that are not intended for public use.
+> Never commit private keys or service credentials unless they are intended for public use and properly secured.
 
-## Running in Unity
+## Running the Application
 
-1. Open `Assets/Scenes/Authentication.unity` as the first scene.
-2. Connect an AR-capable mobile device in Unity's build settings.
-3. Switch the platform to **Android** or **iOS**.
+1. Open `Assets/Scenes/Authentication.unity` as the initial scene.
+2. Connect an AR-capable mobile device.
+3. Open **Build Settings** and switch the target platform to **Android** or **iOS**.
 4. Configure the required player, XR, camera, and Firebase settings.
 5. Build and run the project on the device.
 
-## Application Flow
+## Application Workflow
 
 1. Create an account or sign in.
 2. Open the landing page.
-3. Select a house or blueprint to view in AR.
+3. Select a house model or blueprint.
 4. Scan the configured marker.
-5. Move around or inspect the model.
-6. Open the customization screen to modify the experience or place furniture.
+5. Navigate around or inspect the 3D model.
+6. Open the customization interface to modify elements or place furniture.
 7. Review the estimated cost based on carpet area and cost per square foot.
 
 ## Cost Estimation
 
-The cost calculator currently uses:
+The cost calculator currently applies the following formulas:
 
 ```text
 Total carpet area = number of slabs × carpet area
@@ -115,7 +122,7 @@ The result is displayed in Indian rupees (INR). This estimate is intended for ea
 
 ## Contributing
 
-Contributions are welcome.
+Contributions that improve functionality, usability, documentation, or AR support are welcome.
 
 1. Fork the repository.
 2. Create a feature branch:
@@ -124,16 +131,16 @@ Contributions are welcome.
    git checkout -b feature/your-feature
    ```
 
-3. Make your changes in Unity and commit scene or prefab changes carefully.
-4. Open a pull request describing the update.
+3. Implement and test your changes carefully, with particular attention to Unity scenes and prefabs.
+4. Open a pull request containing a clear description of the update.
 
-When submitting Unity changes, include platform details and steps to reproduce or verify the behavior.
+When submitting Unity changes, include the target platform and detailed steps to reproduce or verify the behavior.
 
-## Repository
+## Related Repositories
 
-- GitHub: https://github.com/omawadhoot/HomewiseVision
-- Original project: https://github.com/bhargavgajare1479/HomewiseVision
+- [Current repository](https://github.com/omawadhoot/HomewiseVision)
+- [Original project](https://github.com/bhargavgajare1479/HomewiseVision)
 
-## Note
+## Important Note
 
-This repository is a Unity project, not a standalone web application. The linked live demo is separate from the Unity AR build.
+This repository contains a Unity application rather than a standalone web application. The linked live demo is separate from the native Unity AR build.
